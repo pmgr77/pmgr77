@@ -1,16 +1,19 @@
-## Hi there 👋
+# 👋 Hey, I'm Peter Magram
 
-<!--
-**pmgr77/pmgr77** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build developer tools and open-source projects.
 
-Here are some ideas to get you started:
+## 🚀 My Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[runtime-xray](https://github.com/pmgr77/runtime-xray)** – Security posture testing for compiled applications.
+- **[whoami](https://pmgr77.github.io/whoami)** – My full portfolio and bio page (coming soon).
+- *More projects on the way...*
+
+## 📫 Where to find me
+
+- [LinkedIn](https://linkedin.com/in/yourprofile) *(replace with your actual LinkedIn URL)*
+- Email: `hello@runtimexray.com`
+- [GitHub](https://github.com/pmgr77)
+
+---
+
+*Building tools that make security simpler.*
