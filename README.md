@@ -10,7 +10,7 @@ I build developer tools and open-source projects.
 
 ## 📫 Where to find me
 
-- [LinkedIn](https://www.linkedin.com/in/peter-magram-6a00668/) *(replace with your actual LinkedIn URL)*
+- [LinkedIn](https://www.linkedin.com/in/peter-magram-6a00668/)
 - Email: `hello@runtimexray.com`
 - [GitHub](https://github.com/pmgr77)
 
